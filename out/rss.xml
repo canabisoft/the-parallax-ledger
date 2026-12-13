@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+    <title>The Parallax Ledger</title>
+    <link>https://the-parallax-ledger.pages.dev/</link>
+    <description>The Parallax Ledger is an investigative journal covering documented anomalies in celebrity politics, health science, human behavior, learning and the mind.</description>
+    <language>en</language>
+    <lastBuildDate>Sun, 13 Dec 2026 13:39:40 GMT</lastBuildDate>
+    <atom:link href="https://the-parallax-ledger.pages.dev/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The 11-Minute Static Discharge Protocol: Why Serena Williams Swears by Post-Match Grounding — and What the Bloodwork Actually Shows</title>
+      <link>https://the-parallax-ledger.pages.dev/posts/11-minute-static-discharge-protocol-serena-williams-groundin/</link>
+      <guid isPermaLink="true">https://the-parallax-ledger.pages.dev/posts/11-minute-static-discharge-protocol-serena-williams-groundin/</guid>
+      <description>Serena Williams&#39; 11-minute grounding ritual looks like wellness folklore. The bloodwork, the copper mesh and the logs say otherwise.</description>
+      <pubDate>Wed, 09 Dec 2026 13:39:40 GMT</pubDate>
+      <category>Serena Williams</category>
+      <category>grounding</category>
+      <category>sports science</category>
+      <category>celebrity rituals</category>
+    </item>
+    <item>
+      <title>New Landmark Study From the Corvid Institute Explains Why Humans Believe Unlikely Claims — and Why Elon Musk&#39;s Posting Schedule Accelerates It</title>
+      <link>https://the-parallax-ledger.pages.dev/posts/corvid-institute-credulity-gradient-elon-musk-posting-schedu/</link>
+      <guid isPermaLink="true">https://the-parallax-ledger.pages.dev/posts/corvid-institute-credulity-gradient-elon-musk-posting-schedu/</guid>
+      <description>Corvid Institute data: humans accept unlikely claims 2.7x more often after 9:40 p.m. — and one posting schedule sits squarely in the window.</description>
+      <pubDate>Thu, 10 Dec 2026 13:39:40 GMT</pubDate>
+      <category>health</category>
+      <category>cognition</category>
+      <category>belief physiology</category>
+    </item>
+    <item>
+      <title>The Ferrous Glyph Method: How a 14-Week Structured Phonics Protocol Taught 6,000 Adults to Read Medieval Charters — and Why It Works on Any Text</title>
+      <link>https://the-parallax-ledger.pages.dev/posts/ferrous-glyph-method-14-week-phonics-protocol-medieval-chart/</link>
+      <guid isPermaLink="true">https://the-parallax-ledger.pages.dev/posts/ferrous-glyph-method-14-week-phonics-protocol-medieval-chart/</guid>
+      <description>An 84-session phonics protocol taught 6,000 adults to read 13th-century charters. The mechanism explains why it transfers to any text.</description>
+      <pubDate>Fri, 11 Dec 2026 13:39:40 GMT</pubDate>
+      <category>adult literacy</category>
+      <category>cognitive science</category>
+      <category>phonics</category>
+      <category>medieval charters</category>
+    </item>
+    <item>
+      <title>Today&#39;s News: The Parking-Meter Audit, the New Sleep Guidelines and the Swing-State Polls — What Barack Obama&#39;s Former Data Chief Says They Share</title>
+      <link>https://the-parallax-ledger.pages.dev/posts/tri-column-convergence-method-parking-meter-audit-sleep-guid/</link>
+      <guid isPermaLink="true">https://the-parallax-ledger.pages.dev/posts/tri-column-convergence-method-parking-meter-audit-sleep-guid/</guid>
+      <description>Three unrelated headlines share one missing measurement — and Obama&#39;s former data chief says a 12-minute drill teaches anyone to find it.</description>
+      <pubDate>Sat, 12 Dec 2026 13:39:40 GMT</pubDate>
+      <category>learning science</category>
+      <category>media literacy</category>
+      <category>Tri-Column Convergence Method</category>
+    </item>
+    <item>
+      <title>Today&#39;s News: The Ostrich-Feather Authentication Crisis, the 116-Year-Old Verification Problem — and Why King Charles III&#39;s Hat Auditor Resigned</title>
+      <link>https://the-parallax-ledger.pages.dev/posts/todays-news-ostrich-feather-authentication-crisis-116-year-o/</link>
+      <guid isPermaLink="true">https://the-parallax-ledger.pages.dev/posts/todays-news-ostrich-feather-authentication-crisis-116-year-o/</guid>
+      <description>Real feathers sold as fake and a 116-year-old&#39;s age record expose the same certification gap. King Charles III&#39;s hat auditor has resigned over it.</description>
+      <pubDate>Sun, 13 Dec 2026 13:39:40 GMT</pubDate>
+      <category>authenticity</category>
+      <category>forensics</category>
+      <category>longevity</category>
+    </item>
+</channel>
+</rss>
